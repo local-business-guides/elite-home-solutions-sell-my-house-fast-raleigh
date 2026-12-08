@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/elite-home-solutions-sell-my-house-fast-raleigh/sitemap.xml
+Sitemap: https://local-business-guides.github.io/elite-home-solutions-sell-my-house-fast-raleigh/news-sitemap.xml
